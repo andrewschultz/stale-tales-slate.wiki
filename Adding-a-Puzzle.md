@@ -7,8 +7,13 @@ Things to check off after adding a new puzzle:
   * add to the region's missed- rule
   * check for possible nudges, particularly if the flip-object is plural e.g. "lumps" should check "lump" as well.
   * check for mistakes, including pluralized or depluralized
-* check for any possible red writing and add it
-* add to scannotes if it is a double-anagram e.g. race acre/care
+* tables.i7x additions
+  * table of (Region) readables: check for any possible red writing and add it
+  * table of (Region) spechelp: for if you got the anagram right
+  * table of (Region) scannotes: (roiling) if it is a double-anagram e.g. race acre/care
+  * table of (Region) done rejects: if the item persists, note you are done with it
+  * table of (Region) hintobjs: add to the hintobj table. HINTALL is also quite useful.
+  * table of (Region) hint-done-notes: probably not necesary unless the item persists after you're done and it's publicly named
 * puzzle validation
   * logsync.txt needs an entry
   * reds.txt needs an entry
@@ -17,10 +22,12 @@ Things to check off after adding a new puzzle:
 * testing framework/RBR file
   * increase the MAX, CURMAX and, if necessary, CURMIN for the region in the RBR file
   * add test cases for the new puzzle solving, along with nudges, scannotes, red writing, mistakes, etc.
-  * add slider test
-* mistakes in the mistakes.i7x file
+  * add "miss all letters" slider test (amak.py word | clip gives a word that doesn't have any letters in common with the final answer)
+  * hch.py to make sure test cases are nominally in place
+  * vtc.py if you added any verb actions (attack, smell, listen)
+* add potential mistakes in the mistakes.i7x file. mist.py checks them.
 * walkthrough stuff
-  * update walkthrough.txt. Remember to ROT13 last lousy points.
+  * update walkthrough.txt. Remember to ROT13 last lousy points. Remember the appendix.
   * update wmet.txt and run wmet.pl. Look to see if you've established new maximums.
   * update logic invisiclues with invis.pl rl e, then invis.pl rl
   * update logic invisiclues with invis.pl roi e, then invis.pl roi
