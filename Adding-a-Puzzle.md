@@ -24,6 +24,7 @@ Things to check off after adding a new puzzle:
   * add test cases for the new puzzle solving, along with nudges, scannotes, red writing, mistakes, etc.
   * add "miss all letters" slider test (amak.py word | clip gives a word that doesn't have any letters in common with the final answer)
   * hch.py to make sure test cases are nominally in place
+  * nuch.py to make sure test cases are nominally in place
   * vtc.py if you added any verb actions (attack, smell, listen)
 * add potential mistakes in the mistakes.i7x file. mist.py checks them.
 * walkthrough stuff
