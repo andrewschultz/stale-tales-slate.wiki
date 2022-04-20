@@ -23,8 +23,7 @@ Things to check off after adding a new puzzle:
   * increase the MAX, CURMAX and, if necessary, CURMIN for the region in the RBR file
   * add test cases for the new puzzle solving, along with nudges, scannotes, red writing, mistakes, etc.
   * add "miss all letters" slider test (amak.py word | clip gives a word that doesn't have any letters in common with the final answer)
-  * hch.py to make sure test cases are nominally in place
-  * nuch.py to make sure test cases are nominally in place
+  * ttc.py to make sure test cases are in place and old ones are removed -- this checks all tables, but in extreme cases, new tables may be added in addition to table entries
   * vtc.py if you added any verb actions (attack, smell, listen)
 * add potential mistakes in the mistakes.i7x file. mist.py checks them.
 * walkthrough stuff
